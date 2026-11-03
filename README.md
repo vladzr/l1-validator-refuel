@@ -4,7 +4,7 @@ Service to regularly check and top up Avalanche L1 validator balances.
 
 ## Quickstart
 
-- Clone repo, install Node.js 22 and `pnpm`
+- Clone repo, install Node.js 22.23.4 (see `.nvmrc`) and `pnpm`
 - install dependencies: `pnpm i`
 - set all required environment variables found in `.env.example` (see also below)
 - use `pnpm build` & `pnpm start` to build and run the service

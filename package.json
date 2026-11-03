@@ -17,7 +17,7 @@
   "author": "xtools-at <https://github.com/xtools-at>",
   "license": "AGPL-3.0-or-later",
   "engines": {
-    "node": ">=22",
+    "node": ">=22.23.4",
     "pnpm": ">=9"
   },
   "packageManager": "pnpm@9.15.4",
