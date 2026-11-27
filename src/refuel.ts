@@ -92,7 +92,7 @@ const increaseValidatorBalance = async (validationId: string) => {
 
 // handler for single validator
 export const handleValidator = async (validation: ValidationInfo) => {
-  const { validationID, nodeID, uptimePercentage } = validation;
+  const { validationID, nodeID, uptimePercentage, isConnected } = validation;
   try {
     const minValidatorBalance = toPChainWei(config.validatorBalanceThreshold);
 
@@ -120,6 +120,14 @@ export const handleValidator = async (validation: ValidationInfo) => {
     ) {
       console.info(
         `- skipping inactive validator ${nodeID}, uptime of ${uptimePercentage.toFixed(1)}% is < ${config.validatorUptimeThresholdPercent}%.`,
+      );
+
+      return;
+    }
+
+    if (config.useValidatorConnectedFilter && isConnected === false) {
+      console.info(
+        `- skipping disconnected validator ${nodeID}, not topping up.`,
       );
 
       return;

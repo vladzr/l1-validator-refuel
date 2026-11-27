@@ -10,6 +10,7 @@ export type ChainConfig = {
   faucetBalanceThresholdWarn: number;
   faucetBalanceThresholdError: number;
   useValidatorUptimeFilter: boolean;
+  useValidatorConnectedFilter: boolean;
   evmChainRpcHost?: string;
   blockchainId: string;
 };

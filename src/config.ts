@@ -21,6 +21,8 @@ const beamMainnet: ChainConfig = {
   validatorUptimeThresholdPercent: Number(process.env.UPTIME_THRESHOLD) || 80,
   useValidatorUptimeFilter:
     process.env.USE_UPTIME_FILTER?.toLowerCase() !== 'false',
+  useValidatorConnectedFilter:
+    process.env.USE_CONNECTED_FILTER?.toLowerCase() !== 'false',
   blacklistedValidatorIds,
 
   faucetBalanceThresholdWarn: Number(process.env.FAUCET_BALANCE_WARN) || 10,

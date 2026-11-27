@@ -26,6 +26,7 @@ jobs:
       REFILL_AMOUNT: '0.2'
       UPTIME_THRESHOLD: '80'
       USE_UPTIME_FILTER: 'true'
+      USE_CONNECTED_FILTER: 'true'
       RPC_EVM: ${{ secrets.RPC_EVM }}
       RPC_PCHAIN: ${{ secrets.RPC_PCHAIN }}
       FAUCET_PK: ${{ secrets.FAUCET_PK }}
@@ -265,6 +266,7 @@ jobs:
       REFILL_AMOUNT: '0.4'
       UPTIME_THRESHOLD: '80'
       USE_UPTIME_FILTER: 'false'
+      USE_CONNECTED_FILTER: 'true'
       FAUCET_BALANCE_WARN: '250'
       FAUCET_BALANCE_ERROR: '10'
       RPC_EVM: ${{ secrets.RPC_EVM }}
